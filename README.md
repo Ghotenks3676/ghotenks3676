@@ -2,11 +2,10 @@
 <div align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:142D4E,50:126E82,100:6554A4&height=210&section=header&text=GHOTENKS&fontSize=58&fontColor=EAFBFF&fontAlignY=38&desc=PLAYER%2001%20%E2%80%A2%20DEVELOPER%20%E2%80%A2%20GAMER&descAlignY=60&descSize=14" width="100%" alt="Ghotenks — Player 01, Developer, Gamer" />✦ Bem-vindo ao meu perfil!
 Programação, videojogos e ideias em construção.
 
-[ PLAYER 01 ]    [ SYSTEM ONLINE ]   [ LEVELING UP ]
 
 ☁️ Desenvolvendo projetos, explorando tecnologias e aprendendo pelo caminho.
 </div>🎮 Sobre mim
-Olá! Sou Ghotenks, um entusiasta de programação e tecnologia.
+Olá! Hernani Cassoma, um entusiasta de programação e tecnologia.
 
 Gosto de transformar ideias em projetos, experimentar ferramentas e explorar diferentes possibilidades através do código.
 - 💻 Programação e desenvolvimento de software.
